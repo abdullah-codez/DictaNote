@@ -1,0 +1,6 @@
+{
+  "name": "DictaNote",
+  "description": "Voice-first structured study notes app. Speak headings, paragraphs, bullet points, and bold highlights hands-free while reading complex documents.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
